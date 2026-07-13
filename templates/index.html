@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourang Tech</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav>
+        <h2>🚀 Gourang Tech</h2>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Projects</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1>Welcome to Gourang Tech</h1>
+
+        <p>I am a <span id="typing"></span></p>
+
+        <div class="hero-buttons">
+            <button>Explore</button>
+            <a href="/static/resume.pdf" class="btn" download>📄 Download Resume</a>
+            <a href="#contact" class="btn">Hire Me</a>
+        </div>
+    </section>
+
+    <section class="about">
+        <h2>About Me</h2>
+
+        <p>
+            Hi, I'm Gourang.<br><br>
+
+            I am learning Python, Web Development and Cyber Security.<br><br>
+
+            My dream is to become one of the best Software Engineers in India.
+        </p>
+    </section>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
+<section class="skills">
+    <h2>My Skills</h2>
+
+    <div class="skill">
+        <p>Python</p>
+        <div class="progress">
+            <div class="progress-bar" style="width:90%;">90%</div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <p>HTML</p>
+        <div class="progress">
+            <div class="progress-bar" style="width:95%;">95%</div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <p>CSS</p>
+        <div class="progress">
+            <div class="progress-bar" style="width:85%;">85%</div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <p>JavaScript</p>
+        <div class="progress">
+            <div class="progress-bar" style="width:70%;">70%</div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <p>Flask</p>
+        <div class="progress">
+            <div class="progress-bar" style="width:80%;">80%</div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <p>Cyber Security</p>
+        <div class="progress">
+            <div class="progress-bar" style="width:75%;">75%</div>
+        </div>
+    </div>
+</section>
+<section class="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>My personal portfolio built using HTML, CSS, JavaScript and Flask.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Python Calculator</h3>
+            <p>A calculator made using Python.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Cyber Security Tools</h3>
+            <p>Learning ethical hacking and security tools.</p>
+        </div>
+
+    </div>
+</section>
+<section class="contact" id="contact">
+
+    <h2>Contact Me</h2>
+    <form action="/contact" method="POST">
+
+        <input type="text" name="name" placeholder="Your Name" required>
+
+        <input type="email" name="email" placeholder="Your Email" required>
+
+        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+    <p>Email: gourangtech@gmail.com</p>
+
+    <p>Phone: +91 8290729143</p>
+
+    <p>Location: Rajasthan, India</p>
+
+    <div class="social-links">
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Instagram</a>
+    </div>
+
+</section>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
